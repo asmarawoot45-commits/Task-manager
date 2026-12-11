@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    background-image: url("https://i.pinimg.com/236x/51/d0/11/51d011aa3bd57ed0c0caa5744d6d484e.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Navigation Box */
+
+.navbar {
+    width: 96%;
+    max-width: 1550px;
+    min-height: 125px;
+    margin: 100px auto;
+    padding: 10px 22px;
+    background: linear-gradient(
+        90deg, #06152f, #16376c, #1f64da
+    );
+
+    border: 4px solid #e9bd49;
+    border-radius: 70px;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    box-shadow: 0 0 25px #e9bd49;
+}
+
+/* Logo */
+
+.logo {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background: white;
+    border: 3px solid gold;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+}
+
+/* Brand */
+
+.brand {
+    color: white;
+    flex-shrink: 0;
+}
+
+.brand h2 {
+    font-size: 52px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: gold;
+}
+
+.brand p {
+    font-size: 15px;
+    margin-top: 9px;
+}
+
+/* Menu */
+
+ul {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+}
+
+ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+
+    padding-bottom: 8px;
+    border-bottom: 3px solid gold;
+
+    transition: 0.3s;
+}
+
+ul li a:hover {
+    color: gold;
+}
+
+/* Email Button */
+
+.email {
+    margin-left: auto;
+    flex-shrink: 0;
+
+    background: linear-gradient(
+        45deg, gold, #fff1a8
+    );
+
+    color: black;
+    text-decoration: none;
+
+    padding: 16px 22px;
+    border-radius: 40px;
+
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+
+    border: 2px solid white;
+    box-shadow: 0 0 15px gold;
+
+    transition: 0.3s;
+}
+
+.email:hover {
+    background: white;
+    transform: scale(1.05);
+}
